@@ -696,7 +696,11 @@ def build_analytics_dashboard(t: ThemePalette, stats_override: dict | None = Non
 # 4.6 — ANIMATED CONTRIBUTION VISUALIZATION (1200 x 306)
 #       Real 367-Day 53x7 Matrix + Animated Neural Telemetry Scanner
 # ============================================================================
-def build_neural_heatmap(t: ThemePalette, days_data: list[dict] | None = None) -> str:
+def build_neural_heatmap(
+    t: ThemePalette,
+    days_data: list[dict] | None = None,
+    total_contributions: int | None = None,
+) -> str:
     W, H = 1200, 306
     data_path = ASSETS_DIR / "contribution" / "contributions-data.json"
     if days_data is None and data_path.exists():
@@ -784,7 +788,7 @@ def build_neural_heatmap(t: ThemePalette, days_data: list[dict] | None = None) -
   {cinema_shell(W, H, t, "heat")}
 
   <text x="48" y="60" class="f-sans" font-size="18" font-weight="800" fill="{t.ink_hi}">53-Week Neural Contribution Matrix</text>
-  <text x="392" y="60" class="f-mono" font-size="10" font-weight="600" fill="{t.emerald}">● 136 TOTAL CONTRIBUTIONS  ·  {active_days} ACTIVE BUILD DAYS</text>
+  <text x="392" y="60" class="f-mono" font-size="10" font-weight="600" fill="{t.emerald}">● {total_contributions if total_contributions is not None else "—"} CONTRIBUTIONS  ·  {active_days} ACTIVE DAYS</text>
   <text x="1152" y="60" text-anchor="end" class="f-mono" font-size="9.5" fill="{t.ink_muted}">{esc(date_span)} · AUTO-SYNCED</text>
 
   {"".join(month_labels)}

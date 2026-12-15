@@ -1,30 +1,42 @@
-name: Sync Profile Telemetry & Contribution Visualizations
+name: Refresh GitHub Contribution Visualizations
 
 on:
   schedule:
-    - cron: "0 2 * * *" # Runs daily at 02:00 UTC (07:30 IST)
+    - cron: "17 0 * * *" # 00:17 UTC / 05:47 IST
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/update_telemetry.py"
+      - "scripts/generate_assets.py"
+      - "assets/contribution/contributions-data.json"
+      - ".github/workflows/update-profile-telemetry.yml"
+
+concurrency:
+  group: profile-contribution-telemetry
+  cancel-in-progress: false
 
 permissions:
   contents: write
 
 jobs:
   update-telemetry:
-    name: Refresh Neural Contribution Matrix & Snake
+    name: Fetch live contributions and regenerate SVGs
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Checkout Profile Repository
+      - name: Checkout profile repository
         uses: actions/checkout@v4
-
-      - name: Set up Python 3.12
+        with:
+          fetch-depth: 1
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Sync 53-Week Neural Contribution Matrix SVGs
+      - name: Fetch contribution calendar and regenerate both themes
         run: python scripts/update_telemetry.py
-
-      - name: Generate Obsidian & Alabaster Contribution Snake SVGs
+      - name: Generate contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         continue-on-error: true
         with:
@@ -34,15 +46,14 @@ jobs:
             assets/contribution/github-snake-light.svg?palette=github-light&color_snake=#9B7428&color_dots=#ECE8DE,#B7E4D1,#52B793,#059669,#9B7428
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Commit & Push Updated Telemetry Assets
+      - name: Commit refreshed contribution data and images
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contribution/
-          if git diff --staged --quiet; then
-            echo "No telemetry changes detected."
+          git add README.md assets/contribution/
+          if git diff --cached --quiet; then
+            echo "No contribution changes detected."
           else
-            git commit -m "chore(telemetry): auto-sync contribution matrix & activity visualizations"
+            git commit -m "chore(telemetry): refresh live GitHub contribution visuals"
             git push
           fi
