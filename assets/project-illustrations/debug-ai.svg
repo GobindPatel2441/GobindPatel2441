@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 344" width="588" height="344" role="img" aria-label="DebugAI — Error &amp; Log Diagnostics">
+  <title>DebugAI — Error &amp; Log Diagnostics</title>
+  <desc>Full-stack developer diagnostic platform transforming cryptic stack traces and raw .log/.json files into root-cause fixes, severity classifications, and persistent MongoDB history.</desc>
+  
+  <defs>
+    <linearGradient id="dbg-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1710" />
+      <stop offset="52%" stop-color="#0D1718" />
+      <stop offset="100%" stop-color="#12141E" />
+    </linearGradient>
+    <linearGradient id="dbg-rim-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#8C6D4F" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="dbg-specular" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7E7C4" stop-opacity="0.0" />
+      <stop offset="30%" stop-color="#F7E7C4" stop-opacity="0.55" />
+      <stop offset="70%" stop-color="#10B981" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#F7E7C4" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="dbg-gold-text" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7E7C4" />
+      <stop offset="52%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#8C6D4F" />
+    </linearGradient>
+    <linearGradient id="dbg-pearl-text" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#B3A99E" />
+    </linearGradient>
+    <linearGradient id="dbg-bar-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#F7E7C4" />
+    </linearGradient>
+    <linearGradient id="dbg-bar-emerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <radialGradient id="dbg-orb-gold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="dbg-orb-emerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <filter id="dbg-soft-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .f-disp { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; letter-spacing: -0.025em; }
+      .f-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace; }
+      @keyframes cursorBlink {
+        0%, 48% { opacity: 1; }
+        50%, 98% { opacity: 0.12; }
+        100% { opacity: 1; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.30; }
+        50% { opacity: 0.85; }
+      }
+      .cursor-blink { animation: cursorBlink 1.15s infinite; }
+      .node-p1 { animation: nodePulse 4.8s ease-in-out infinite; }
+      .node-p2 { animation: nodePulse 6.2s ease-in-out 1.4s infinite; }
+      .node-p3 { animation: nodePulse 5.4s ease-in-out 2.6s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor-blink, .node-p1, .node-p2, .node-p3 { animation: none !important; }
+        animate, animateMotion, animateTransform { display: none !important; }
+      }
+    </style>
+  </defs>
+  
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="588" height="344" rx="22" fill="#07090D" />
+  <!-- Cinema Atmospheric Aurora Rim -->
+  <rect x="10" y="10" width="568" height="324" rx="19"
+        fill="url(#dbg-rim)" stroke="url(#dbg-rim-border)" stroke-width="1" />
+  <ellipse cx="129" cy="61" rx="164" ry="144" fill="url(#dbg-orb-gold)" />
+  <ellipse cx="470" cy="282" rx="152" ry="137" fill="url(#dbg-orb-emerald)" />
+  <!-- Inner Primary Glass Card -->
+  <rect x="20" y="20" width="548" height="304" rx="15"
+        fill="#0C0F16" fill-opacity="0.93" stroke="#26231D" stroke-width="1" />
+  <!-- Top Specular Highlight Line -->
+  <line x1="44" y1="20.5" x2="544" y2="20.5"
+        stroke="url(#dbg-specular)" stroke-width="1.4" />
+
+  <!-- Top Eyebrow & Badge -->
+  <text x="38" y="53" class="f-mono" font-size="10" font-weight="800" fill="#D4AF37" letter-spacing="0.14em">PROJECT 05</text>
+  <rect x="150" y="38" width="165" height="22" rx="11" fill="#1C1810" stroke="#4A3D1F" stroke-width="1" />
+  <text x="232.5" y="53" text-anchor="middle" class="f-mono" font-size="9" font-weight="700" fill="#D4AF37">DEV INTELLIGENCE SUITE</text>
+  <text x="550" y="53" text-anchor="end" class="f-mono" font-size="11" font-weight="700" fill="#D4AF37">REPO ↗</text>
+
+  <!-- Title + Right Radial Telemetry Ring -->
+  <text x="38" y="90" class="f-sans" font-size="19.5" font-weight="800" fill="#FFFFFF">DebugAI — Error &amp; Log Diagnostics</text>
+  
+  <g>
+    <circle cx="516" cy="128" r="30" fill="#141924" stroke="#1A202E" stroke-width="4" />
+    <circle cx="516" cy="128" r="30" fill="none" stroke="#D4AF37" stroke-width="4"
+            stroke-linecap="round" pathLength="100" stroke-dasharray="90.0 10.0"
+            transform="rotate(-90 516 128)" />
+    <text x="516" y="129" text-anchor="middle" class="f-mono" font-size="11.5" font-weight="700" fill="#FFFFFF">4-TIER</text>
+    <text x="516" y="141" text-anchor="middle" class="f-mono" font-size="7.5" font-weight="600" fill="#756E66" letter-spacing="0.06em">LOG PARSER</text>
+  </g>
+
+  <text x="38" y="118" class="f-sans" font-size="12" fill="#B3A99E">Full-stack developer diagnostic platform transforming cryptic</text><text x="38" y="136" class="f-sans" font-size="12" fill="#B3A99E">stack traces and raw .log/.json files into root-cause fixes,</text><text x="38" y="154" class="f-sans" font-size="12" fill="#B3A99E">severity classifications, and persistent MongoDB history.</text>
+  <circle cx="43" cy="180" r="2.5" fill="#D4AF37" /><text x="54" y="184" class="f-sans" font-size="11.2" fill="#F4EBE2">Automated INFO → CRITICAL log parser + offline regex engine</text><circle cx="43" cy="199" r="2.5" fill="#D4AF37" /><text x="54" y="203" class="f-sans" font-size="11.2" fill="#F4EBE2">Node.js + Express + Mongoose API paired with Vite dashboard</text>
+  <rect x="38" y="222" width="512" height="42" rx="10" fill="#141924" stroke="#232938" stroke-width="1" /><line x1="66" y1="243" x2="522" y2="243" stroke="#222632" stroke-width="1.4" /><circle r="2.6" fill="#D4AF37"><animateMotion dur="3.6s" repeatCount="indefinite" path="M 66 243 H 522" /></circle>
+  <g>
+    <rect x="54.0" y="232" width="114.0" height="22" rx="11.0" fill="#0C0F16" stroke="#232938" stroke-width="1" />
+    <text x="111.0" y="246.1" text-anchor="middle" class="f-mono" font-size="8.8" font-weight="600" fill="#F4EBE2">Stack/Logs</text>
+  </g>
+  <g>
+    <rect x="176.0" y="232" width="114.0" height="22" rx="11.0" fill="#0C0F16" stroke="#232938" stroke-width="1" />
+    <text x="233.0" y="246.1" text-anchor="middle" class="f-mono" font-size="8.8" font-weight="600" fill="#F4EBE2">Regex+AI</text>
+  </g>
+  <g>
+    <rect x="298.0" y="232" width="114.0" height="22" rx="11.0" fill="#0C0F16" stroke="#232938" stroke-width="1" />
+    <text x="355.0" y="246.1" text-anchor="middle" class="f-mono" font-size="8.8" font-weight="600" fill="#F4EBE2">Express</text>
+  </g>
+  <g>
+    <rect x="420.0" y="232" width="114.0" height="22" rx="11.0" fill="#0C0F16" stroke="#4A3D1F" stroke-width="1" />
+    <text x="477.0" y="246.1" text-anchor="middle" class="f-mono" font-size="8.8" font-weight="600" fill="#D4AF37">MongoDB</text>
+  </g>
+  
+  <g>
+    <rect x="38" y="279" width="69" height="23" rx="11.5" fill="#141924" stroke="#232938" stroke-width="1" />
+    <text x="72.5" y="293.7" text-anchor="middle" class="f-mono" font-size="9.2" font-weight="600" fill="#B3A99E">Node.js</text>
+  </g>
+  <g>
+    <rect x="115" y="279" width="69" height="23" rx="11.5" fill="#141924" stroke="#232938" stroke-width="1" />
+    <text x="149.5" y="293.7" text-anchor="middle" class="f-mono" font-size="9.2" font-weight="600" fill="#B3A99E">Express</text>
+  </g>
+  <g>
+    <rect x="192" y="279" width="69" height="23" rx="11.5" fill="#141924" stroke="#232938" stroke-width="1" />
+    <text x="226.5" y="293.7" text-anchor="middle" class="f-mono" font-size="9.2" font-weight="600" fill="#B3A99E">MongoDB</text>
+  </g>
+  <g>
+    <rect x="269" y="279" width="56" height="23" rx="11.5" fill="#141924" stroke="#232938" stroke-width="1" />
+    <text x="297.0" y="293.7" text-anchor="middle" class="f-mono" font-size="9.2" font-weight="600" fill="#B3A99E">Vite</text>
+  </g>
+  <g>
+    <rect x="333" y="279" width="90" height="23" rx="11.5" fill="#141924" stroke="#232938" stroke-width="1" />
+    <text x="378.0" y="293.7" text-anchor="middle" class="f-mono" font-size="9.2" font-weight="600" fill="#B3A99E">JavaScript</text>
+  </g>
+</svg>

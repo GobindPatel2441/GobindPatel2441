@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img" aria-label="Gobind Patel — AI &amp; Full-Stack Systems Architect">
+  <title>Gobind Patel — AI &amp; Full-Stack Systems Architect</title>
+  <desc>B.Tech CSE (AI &amp; ML) student at Sri Sri University (CGPA 8.89/10), 2nd Prize National Hackathon Winner, building multimodal AI, RAG pipelines, and full-stack software.</desc>
+  
+  <defs>
+    <linearGradient id="hero-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAE3D3" />
+      <stop offset="52%" stop-color="#E2ECE7" />
+      <stop offset="100%" stop-color="#E7E9F0" />
+    </linearGradient>
+    <linearGradient id="hero-rim-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9B7428" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#059669" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#6E501A" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="hero-specular" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9B7640" stop-opacity="0.0" />
+      <stop offset="30%" stop-color="#9B7640" stop-opacity="0.40" />
+      <stop offset="70%" stop-color="#059669" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#9B7640" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="hero-gold-text" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9B7640" />
+      <stop offset="52%" stop-color="#9B7428" />
+      <stop offset="100%" stop-color="#6E501A" />
+    </linearGradient>
+    <linearGradient id="hero-pearl-text" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14110D" />
+      <stop offset="100%" stop-color="#554E44" />
+    </linearGradient>
+    <linearGradient id="hero-bar-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9B7428" />
+      <stop offset="100%" stop-color="#9B7640" />
+    </linearGradient>
+    <linearGradient id="hero-bar-emerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <radialGradient id="hero-orb-gold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9B7428" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#9B7428" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hero-orb-emerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0" />
+    </radialGradient>
+    <filter id="hero-soft-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .f-disp { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; letter-spacing: -0.025em; }
+      .f-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace; }
+      @keyframes cursorBlink {
+        0%, 48% { opacity: 1; }
+        50%, 98% { opacity: 0.12; }
+        100% { opacity: 1; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.30; }
+        50% { opacity: 0.85; }
+      }
+      .cursor-blink { animation: cursorBlink 1.15s infinite; }
+      .node-p1 { animation: nodePulse 4.8s ease-in-out infinite; }
+      .node-p2 { animation: nodePulse 6.2s ease-in-out 1.4s infinite; }
+      .node-p3 { animation: nodePulse 5.4s ease-in-out 2.6s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor-blink, .node-p1, .node-p2, .node-p3 { animation: none !important; }
+        animate, animateMotion, animateTransform { display: none !important; }
+      }
+    </style>
+  </defs>
+  
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="1200" height="450" rx="22" fill="#F6F3EC" />
+  <!-- Cinema Atmospheric Aurora Rim -->
+  <rect x="12" y="12" width="1176" height="426" rx="19"
+        fill="url(#hero-rim)" stroke="url(#hero-rim-border)" stroke-width="1" />
+  <ellipse cx="264" cy="81" rx="336" ry="189" fill="url(#hero-orb-gold)" />
+  <ellipse cx="960" cy="369" rx="312" ry="180" fill="url(#hero-orb-emerald)" />
+  <!-- Inner Primary Glass Card -->
+  <rect x="24" y="24" width="1152" height="402" rx="15"
+        fill="#FFFFFF" fill-opacity="0.93" stroke="#DFD7C5" stroke-width="1" />
+  <!-- Top Specular Highlight Line -->
+  <line x1="48" y1="24.5" x2="1152" y2="24.5"
+        stroke="url(#hero-specular)" stroke-width="1.4" />
+  <!-- SmoothUI-inspired 4-layer tapered perimeter BorderBeam -->
+  <rect x="24" y="24" width="1152" height="402" rx="15" fill="none"
+        stroke="#9B7428" stroke-width="2.2" stroke-opacity="0.28"
+        pathLength="100" stroke-dasharray="16 84" filter="url(#hero-soft-glow)">
+    <animate attributeName="stroke-dashoffset" from="100" to="0" dur="9s" repeatCount="indefinite" />
+  </rect>
+  <rect x="24" y="24" width="1152" height="402" rx="15" fill="none"
+        stroke="#9B7640" stroke-width="1.3" stroke-opacity="0.85"
+        pathLength="100" stroke-dasharray="8 92">
+    <animate attributeName="stroke-dashoffset" from="100" to="0" dur="9s" repeatCount="indefinite" />
+  </rect>
+  <g class="constellation">
+  <line x1="56" y1="62" x2="145" y2="48" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="145" y1="48" x2="242" y2="86" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="56" y1="62" x2="110" y2="148" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="242" y1="86" x2="110" y2="148" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="242" y1="86" x2="330" y2="58" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="330" y1="58" x2="430" y2="92" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="430" y1="92" x2="540" y2="54" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="540" y1="54" x2="630" y2="96" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="68" y1="285" x2="175" y2="320" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="175" y1="320" x2="310" y2="298" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="310" y1="298" x2="485" y2="315" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="485" y1="315" x2="640" y2="290" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="110" y1="148" x2="68" y2="285" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="630" y1="96" x2="740" y2="62" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="740" y1="62" x2="885" y2="52" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="885" y1="52" x2="1040" y2="66" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="1040" y1="66" x2="1135" y2="105" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <line x1="1135" y1="105" x2="1140" y2="295" stroke="#9B7428" stroke-opacity="0.18" stroke-width="0.8" />
+  <circle cx="56" cy="62" r="1.9" fill="#9B7428" class="node-p1" />
+  <circle cx="145" cy="48" r="1.3" fill="#9B7428" class="node-p2" />
+  <circle cx="242" cy="86" r="1.3" fill="#9B7428" class="node-p3" />
+  <circle cx="110" cy="148" r="1.3" fill="#9B7428" class="node-p1" />
+  <circle cx="330" cy="58" r="1.9" fill="#9B7428" class="node-p2" />
+  <circle cx="430" cy="92" r="1.3" fill="#9B7428" class="node-p3" />
+  <circle cx="540" cy="54" r="1.3" fill="#9B7428" class="node-p1" />
+  <circle cx="630" cy="96" r="1.3" fill="#9B7428" class="node-p2" />
+  <circle cx="68" cy="285" r="1.9" fill="#9B7428" class="node-p3" />
+  <circle cx="175" cy="320" r="1.3" fill="#9B7428" class="node-p1" />
+  <circle cx="310" cy="298" r="1.3" fill="#9B7428" class="node-p2" />
+  <circle cx="485" cy="315" r="1.3" fill="#9B7428" class="node-p3" />
+  <circle cx="640" cy="290" r="1.9" fill="#9B7428" class="node-p1" />
+  <circle cx="740" cy="62" r="1.3" fill="#9B7428" class="node-p2" />
+  <circle cx="885" cy="52" r="1.3" fill="#9B7428" class="node-p3" />
+  <circle cx="1040" cy="66" r="1.3" fill="#9B7428" class="node-p1" />
+  <circle cx="1135" cy="105" r="1.9" fill="#9B7428" class="node-p2" />
+  <circle cx="1140" cy="295" r="1.3" fill="#9B7428" class="node-p3" />
+  </g>
+  
+  <g stroke="#9B7428" stroke-width="1.2" stroke-opacity="0.45" fill="none" stroke-linecap="square">
+    <path d="M 38 50 V 38 H 50" />
+    <path d="M 1150 38 H 1162 V 50" />
+    <path d="M 38 400 V 412 H 50" />
+    <path d="M 1150 412 H 1162 V 400" />
+  </g>
+
+  <!-- Top Capsule Bar -->
+  <rect x="48" y="44" width="44" height="28" rx="8" fill="#F7F1E1" stroke="#D8C496" stroke-width="1" />
+  <text x="70" y="62" text-anchor="middle" class="f-mono" font-size="12" font-weight="800" fill="#9B7428">GP.</text>
+
+  <rect x="104" y="44" width="388" height="28" rx="14" fill="#E6F6F0" stroke="#A7DFCA" stroke-width="1" />
+  
+  <g>
+    <circle cx="122" cy="58" r="3.5" fill="#059669" opacity="0.45">
+      <animate attributeName="r" values="3.5;8.5;3.5" dur="2.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.65;0.0;0.65" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="122" cy="58" r="3.2" fill="#059669" />
+  </g>
+  <text x="136" y="62" class="f-mono" font-size="10" font-weight="700" fill="#059669" letter-spacing="0.09em">AVAILABLE FOR AI/ML &amp; SWE ROLES · CLASS OF 2027</text>
+
+  <rect x="936" y="44" width="216" height="28" rx="14" fill="#F5F2EA" stroke="#E2DDD0" stroke-width="1" />
+  <text x="1044" y="62" text-anchor="middle" class="f-mono" font-size="10" font-weight="600" fill="#554E44" letter-spacing="0.06em">BHUBANESWAR, IN · UTC+5:30</text>
+
+  <!-- Left Monumental Display Identity -->
+  <text x="48" y="106" class="f-mono" font-size="11" font-weight="700" fill="#9B7428" letter-spacing="0.24em">GOBIND PATEL  //  @GOBINDPATEL2441</text>
+
+  <text x="48" y="160" class="f-disp" font-size="44" font-weight="800" fill="url(#hero-pearl-text)">I ARCHITECT</text>
+  <text x="48" y="212" class="f-disp" font-size="44" font-weight="800" fill="url(#hero-gold-text)">INTELLIGENT SYSTEMS.</text>
+
+  <text x="48" y="254" class="f-mono" font-size="10.5" font-weight="700" fill="#1E1A14" letter-spacing="0.14em">MULTIMODAL AI &amp; RAG  ·  PYTHON &amp; CORE JAVA  ·  FULL-STACK ENGINEERING</text>
+
+  <text x="48" y="284" class="f-sans" font-size="13.5" fill="#554E44">B.Tech Computer Science &amp; Engineering (AI &amp; ML) scholar at <tspan fill="#14110D" font-weight="700">Sri Sri University</tspan>.</text>
+  <text x="48" y="305" class="f-sans" font-size="13.5" fill="#554E44">Engineering emotion-aware multimodal AI, sub-15ms vector RAG engines, and</text>
+  <text x="48" y="326" class="f-sans" font-size="13.5" fill="#554E44">production full-stack software grounded in real-world latency &amp; safety discipline.</text>
+
+  
+  <g>
+    <rect x="690" y="94" width="462" height="236" rx="13" fill="#F3F0E8" stroke="#E2DDD0" stroke-width="1.2" />
+    <path d="M 690 107 Q 690 94 703 94 H 1139 Q 1152 94 1152 107 V 126 H 690 Z"
+          fill="#E8E3D7" />
+    <line x1="690" y1="126" x2="1152" y2="126" stroke="#E4DFD3" stroke-width="1" />
+    <circle cx="708" cy="110" r="4.5" fill="#EF4444" />
+    <circle cx="723" cy="110" r="4.5" fill="#EAB308" />
+    <circle cx="738" cy="110" r="4.5" fill="#22C55E" />
+    <text x="921.0" y="114" text-anchor="middle" class="f-mono" font-size="10" font-weight="600" fill="#7E766A">gobind@neural-atelier — zsh</text>
+    <text x="1136" y="114" text-anchor="end" class="f-mono" font-size="9" font-weight="700" fill="#059669">● LIVE</text>
+
+    <text x="708" y="150" class="f-mono" font-size="11" fill="#9B7428" font-weight="700">➜ ~</text>
+    <text x="738" y="150" class="f-mono" font-size="11" fill="#14110D">gobind --inspect-systems --verified</text>
+
+    <text x="708" y="174" class="f-mono" font-size="10.2" fill="#059669">[SENTIX]</text>
+    <text x="772" y="174" class="f-mono" font-size="10.2" fill="#554E44">Multimodal Affect + ASL BiLSTM · 2.03ms CPU</text>
+
+    <text x="708" y="195" class="f-mono" font-size="10.2" fill="#0284C7">[MED-RAG]</text>
+    <text x="772" y="195" class="f-mono" font-size="10.2" fill="#554E44">FAISS 384d (&lt;15ms) → Groq LPU (150+ tok/s)</text>
+
+    <text x="708" y="216" class="f-mono" font-size="10.2" fill="#9B7428">[LOCAL-AI]</text>
+    <text x="778" y="216" class="f-mono" font-size="10.2" fill="#554E44">FastAPI + ChromaDB + Ollama Zero-Key RAG</text>
+
+    <text x="708" y="237" class="f-mono" font-size="10.2" fill="#B45309">[AWARD]</text>
+    <text x="772" y="237" class="f-mono" font-size="10.2" fill="#554E44">2nd Prize · Chakravyuh 1.0 National Sprint</text>
+
+    <line x1="708" y1="254" x2="1134" y2="254" stroke="#E4DFD3" stroke-dasharray="3 3" />
+
+    <!-- Animated Neural Pipeline Mini-Trace inside Console -->
+    <text x="708" y="274" class="f-mono" font-size="9.2" font-weight="700" fill="#7E766A" letter-spacing="0.08em">ACTIVE INFERENCE PIPELINE</text>
+    <path id="hero-pipe" d="M 718 296 H 1124" stroke="#E4DFD3" stroke-width="1.5" fill="none" />
+    <circle r="3.2" fill="#059669" filter="url(#hero-soft-glow)">
+      <animateMotion dur="3.4s" repeatCount="indefinite" path="M 718 296 H 1124" />
+    </circle>
+    
+  <g>
+    <rect x="708" y="285" width="88" height="22" rx="11.0" fill="#F5F2EA" stroke="#E2DDD0" stroke-width="1" />
+    <text x="752.0" y="299.2" text-anchor="middle" class="f-mono" font-size="9.2" font-weight="600" fill="#1E1A14">Vision/NLP</text>
+  </g>
+    
+  <g>
+    <rect x="816" y="285" width="96" height="22" rx="11.0" fill="#F5F2EA" stroke="#D8C496" stroke-width="1" />
+    <text x="864.0" y="299.2" text-anchor="middle" class="f-mono" font-size="9.2" font-weight="600" fill="#9B7428">FAISS/NLLB</text>
+  </g>
+    
+  <g>
+    <rect x="932" y="285" width="96" height="22" rx="11.0" fill="#F5F2EA" stroke="#A7DFCA" stroke-width="1" />
+    <text x="980.0" y="299.2" text-anchor="middle" class="f-mono" font-size="9.2" font-weight="600" fill="#059669">Llama3/Groq</text>
+  </g>
+    <text x="1044" y="300" class="f-mono" font-size="10.5" font-weight="700" fill="#14110D">READY</text>
+    <rect x="1084" y="289" width="7" height="13" rx="1.5" fill="#9B7428" class="cursor-blink" />
+  </g>
+  <rect x="48" y="350" width="1104" height="60" rx="12" fill="#F5F2EA" fill-opacity="0.88" stroke="#E2DDD0" stroke-width="1" /><text x="70.0" y="376" class="f-mono" font-size="16" font-weight="800" fill="#9B7428">8.89 / 10</text><text x="70.0" y="391" class="f-mono" font-size="9" font-weight="700" fill="#1E1A14" letter-spacing="0.08em">B.TECH CSE (AI/ML) CGPA</text><text x="70.0" y="403" class="f-sans" font-size="9.5" fill="#7E766A">First Division w/ Distinction</text><line x1="324.0" y1="360" x2="324.0" y2="400" stroke="#E4DFD3" stroke-width="1" /><text x="346.0" y="376" class="f-mono" font-size="16" font-weight="800" fill="#9B7428">2ND PRIZE</text><text x="346.0" y="391" class="f-mono" font-size="9" font-weight="700" fill="#1E1A14" letter-spacing="0.08em">CHAKRAVYUH 1.0 NATIONAL</text><text x="346.0" y="403" class="f-sans" font-size="9.5" fill="#7E766A">36-Hour Collegiate Hackathon</text><line x1="600.0" y1="360" x2="600.0" y2="400" stroke="#E4DFD3" stroke-width="1" /><text x="622.0" y="376" class="f-mono" font-size="16" font-weight="800" fill="#9B7428">12 REPOS</text><text x="622.0" y="391" class="f-mono" font-size="9" font-weight="700" fill="#1E1A14" letter-spacing="0.08em">ORIGINAL AI &amp; FULL-STACK</text><text x="622.0" y="403" class="f-sans" font-size="9.5" fill="#7E766A">7 Python AI &amp; RAG Systems</text><line x1="876.0" y1="360" x2="876.0" y2="400" stroke="#E4DFD3" stroke-width="1" /><text x="898.0" y="376" class="f-mono" font-size="16" font-weight="800" fill="#9B7428">11+ INDIC</text><text x="898.0" y="391" class="f-mono" font-size="9" font-weight="700" fill="#1E1A14" letter-spacing="0.08em">MULTIMODAL EMOTION AI</text><text x="898.0" y="403" class="f-sans" font-size="9.5" fill="#7E766A">DeepFace · NLLB-200 · Llama 3</text>
+</svg>

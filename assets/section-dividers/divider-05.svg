@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54" role="img" aria-label="05 — National Honors, Accreditations &amp; Internships">
+  <title>05 — National Honors, Accreditations &amp; Internships</title>
+  <desc>VERIFIED CREDENTIALS</desc>
+  
+  <defs>
+    <linearGradient id="div05-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1710" />
+      <stop offset="52%" stop-color="#0D1718" />
+      <stop offset="100%" stop-color="#12141E" />
+    </linearGradient>
+    <linearGradient id="div05-rim-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#8C6D4F" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="div05-specular" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7E7C4" stop-opacity="0.0" />
+      <stop offset="30%" stop-color="#F7E7C4" stop-opacity="0.55" />
+      <stop offset="70%" stop-color="#10B981" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#F7E7C4" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="div05-gold-text" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7E7C4" />
+      <stop offset="52%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#8C6D4F" />
+    </linearGradient>
+    <linearGradient id="div05-pearl-text" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#B3A99E" />
+    </linearGradient>
+    <linearGradient id="div05-bar-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#F7E7C4" />
+    </linearGradient>
+    <linearGradient id="div05-bar-emerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <radialGradient id="div05-orb-gold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="div05-orb-emerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <filter id="div05-soft-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .f-disp { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; letter-spacing: -0.025em; }
+      .f-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace; }
+      @keyframes cursorBlink {
+        0%, 48% { opacity: 1; }
+        50%, 98% { opacity: 0.12; }
+        100% { opacity: 1; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.30; }
+        50% { opacity: 0.85; }
+      }
+      .cursor-blink { animation: cursorBlink 1.15s infinite; }
+      .node-p1 { animation: nodePulse 4.8s ease-in-out infinite; }
+      .node-p2 { animation: nodePulse 6.2s ease-in-out 1.4s infinite; }
+      .node-p3 { animation: nodePulse 5.4s ease-in-out 2.6s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor-blink, .node-p1, .node-p2, .node-p3 { animation: none !important; }
+        animate, animateMotion, animateTransform { display: none !important; }
+      }
+    </style>
+  </defs>
+  <!-- Notched Architectural Rule -->
+  <path d="M 16 38 H 290 L 304 24 H 1184" fill="none" stroke="#222632" stroke-width="1.3" />
+  <path d="M 16 38 H 96" fill="none" stroke="#D4AF37" stroke-width="2.2" stroke-linecap="round" />
+  <circle cx="304" cy="24" r="3" fill="#10B981" />
+  <text x="16" y="23" class="f-mono" font-size="10.5" font-weight="800" fill="#D4AF37" letter-spacing="0.18em">05 // VERIFIED CREDENTIALS</text>
+  <text x="322" y="18" class="f-sans" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="0.02em">National Honors, Accreditations &amp; Internships</text>
+  <text x="1184" y="18" text-anchor="end" class="f-mono" font-size="9.5" fill="#756E66" letter-spacing="0.12em">GOBINDPATEL2441</text>
+</svg>

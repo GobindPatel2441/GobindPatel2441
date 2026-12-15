@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 54" width="282" height="54" role="img" aria-label="Direct Email — gobindpatel2005@gmail.com">
+  <title>Direct Email — gobindpatel2005@gmail.com</title>
+  <desc>Navigate to Direct Email</desc>
+  <rect x="1" y="1" width="280" height="52" rx="14" fill="#FFFFFF" stroke="#A7DFCA" stroke-width="1.2" />
+  <rect x="10" y="9" width="36" height="36" rx="10" fill="#E6F6F0" stroke="#A7DFCA" stroke-width="1" />
+  <g transform="translate(19, 18)" stroke="#059669" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.5" y="3.5" width="15" height="11" rx="2" /><polyline points="2 4.5 9 9.5 16 4.5" />
+  </g>
+  <text x="58" y="25" font-family="'Plus Jakarta Sans', -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#14110D">Direct Email</text>
+  <text x="58" y="40" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="500" fill="#7E766A">gobindpatel2005@gmail.com</text>
+  <text x="264" y="31" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#059669">↗</text>
+</svg>

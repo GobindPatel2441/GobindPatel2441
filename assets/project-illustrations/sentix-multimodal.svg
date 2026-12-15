@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="SENTIX — Multimodal Emotion-Aware &amp; ASL AI Companion">
+  <title>SENTIX — Multimodal Emotion-Aware &amp; ASL AI Companion</title>
+  <desc>Flagship multimodal AI chatbot uniting DeepFace, MediaPipe ASL recognition, BERT affect classification, NLLB-200 Indic translation, and local Llama 3 streaming.</desc>
+  
+  <defs>
+    <linearGradient id="snx-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1710" />
+      <stop offset="52%" stop-color="#0D1718" />
+      <stop offset="100%" stop-color="#12141E" />
+    </linearGradient>
+    <linearGradient id="snx-rim-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#8C6D4F" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="snx-specular" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7E7C4" stop-opacity="0.0" />
+      <stop offset="30%" stop-color="#F7E7C4" stop-opacity="0.55" />
+      <stop offset="70%" stop-color="#10B981" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#F7E7C4" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="snx-gold-text" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7E7C4" />
+      <stop offset="52%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#8C6D4F" />
+    </linearGradient>
+    <linearGradient id="snx-pearl-text" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#B3A99E" />
+    </linearGradient>
+    <linearGradient id="snx-bar-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#F7E7C4" />
+    </linearGradient>
+    <linearGradient id="snx-bar-emerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <radialGradient id="snx-orb-gold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="snx-orb-emerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <filter id="snx-soft-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .f-disp { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; letter-spacing: -0.025em; }
+      .f-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace; }
+      @keyframes cursorBlink {
+        0%, 48% { opacity: 1; }
+        50%, 98% { opacity: 0.12; }
+        100% { opacity: 1; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.30; }
+        50% { opacity: 0.85; }
+      }
+      .cursor-blink { animation: cursorBlink 1.15s infinite; }
+      .node-p1 { animation: nodePulse 4.8s ease-in-out infinite; }
+      .node-p2 { animation: nodePulse 6.2s ease-in-out 1.4s infinite; }
+      .node-p3 { animation: nodePulse 5.4s ease-in-out 2.6s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor-blink, .node-p1, .node-p2, .node-p3 { animation: none !important; }
+        animate, animateMotion, animateTransform { display: none !important; }
+      }
+    </style>
+  </defs>
+  
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="1200" height="350" rx="22" fill="#07090D" />
+  <!-- Cinema Atmospheric Aurora Rim -->
+  <rect x="12" y="12" width="1176" height="326" rx="19"
+        fill="url(#snx-rim)" stroke="url(#snx-rim-border)" stroke-width="1" />
+  <ellipse cx="264" cy="63" rx="336" ry="147" fill="url(#snx-orb-gold)" />
+  <ellipse cx="960" cy="287" rx="312" ry="140" fill="url(#snx-orb-emerald)" />
+  <!-- Inner Primary Glass Card -->
+  <rect x="24" y="24" width="1152" height="302" rx="15"
+        fill="#0C0F16" fill-opacity="0.93" stroke="#26231D" stroke-width="1" />
+  <!-- Top Specular Highlight Line -->
+  <line x1="48" y1="24.5" x2="1152" y2="24.5"
+        stroke="url(#snx-specular)" stroke-width="1.4" />
+  
+  <g stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.4" fill="none" stroke-linecap="square">
+    <path d="M 36 46 V 36 H 46" />
+    <path d="M 1154 36 H 1164 V 46" />
+    <path d="M 36 304 V 314 H 46" />
+    <path d="M 1154 314 H 1164 V 304" />
+  </g>
+
+  <!-- Top Header Row -->
+  <rect x="48" y="44" width="164" height="24" rx="12" fill="#1C1810" stroke="#4A3D1F" stroke-width="1" />
+  <text x="130" y="60" text-anchor="middle" class="f-mono" font-size="9.5" font-weight="700" fill="#D4AF37" letter-spacing="0.08em">FLAGSHIP AI SYSTEM · 01</text>
+
+  <rect x="222" y="44" width="218" height="24" rx="12" fill="#0B1F1A" stroke="#164E3E" stroke-width="1" />
+  <text x="331" y="60" text-anchor="middle" class="f-mono" font-size="9.5" font-weight="700" fill="#10B981">MULTIMODAL AFFECT + DUAL ASL</text>
+
+  <text x="1152" y="60" text-anchor="end" class="f-mono" font-size="11" font-weight="700" fill="#D4AF37">OPEN REPOSITORY ↗</text>
+
+  <!-- Left Narrative & Capabilities -->
+  <text x="48" y="102" class="f-sans" font-size="22" font-weight="800" fill="#FFFFFF">SENTIX — Multimodal Affect &amp; Dual-ASL AI Companion</text>
+  <text x="48" y="128" class="f-sans" font-size="12.5" fill="#B3A99E">Bridges affective, vocal, visual, and sign-language barriers in real-time human-AI interaction.</text>
+  <text x="48" y="147" class="f-sans" font-size="12.5" fill="#B3A99E">Synthesizes facial affect, acoustic &amp; BERT text emotion, bidirectional translation across 12 Indic</text>
+  <text x="48" y="166" class="f-sans" font-size="12.5" fill="#B3A99E">languages (Meta NLLB-200), distress guardrails, and Dual-Model ASL fingerspelling &amp; word signs.</text>
+
+  <!-- Key Feature Bullets -->
+  <circle cx="54" cy="194" r="3" fill="#D4AF37" />
+  <text x="66" y="198" class="f-sans" font-size="11.5" fill="#F4EBE2"><tspan font-weight="700">Dual-Model ASL Studio:</tspan> 126-pt MLP fingerspelling (99.3% val) + 225-pt BiLSTM-Attention (2.03ms)</text>
+  <circle cx="54" cy="216" r="3" fill="#10B981" />
+  <text x="66" y="220" class="f-sans" font-size="11.5" fill="#F4EBE2"><tspan font-weight="700">12 Indic Scripts &amp; Safety Gate:</tspan> Auto-detects Hindi, Odia, Bengali, Tamil, Telugu &amp; crisis routing</text>
+  <circle cx="54" cy="238" r="3" fill="#38BDF8" />
+  <text x="66" y="242" class="f-sans" font-size="11.5" fill="#F4EBE2"><tspan font-weight="700">Local Llama 3 Empathy Stream:</tspan> Affect-conditioned NDJSON streaming via Ollama + 5-frame sign gate</text>
+
+  <!-- Tech Stack Pills -->
+  
+  <g>
+    <rect x="48" y="268" width="76" height="25" rx="12.5" fill="#141924" stroke="#232938" stroke-width="1" />
+    <text x="86.0" y="283.9" text-anchor="middle" class="f-mono" font-size="9.8" font-weight="600" fill="#F4EBE2">Python 3</text>
+  </g>
+  
+  <g>
+    <rect x="132" y="268" width="76" height="25" rx="12.5" fill="#141924" stroke="#232938" stroke-width="1" />
+    <text x="170.0" y="283.9" text-anchor="middle" class="f-mono" font-size="9.8" font-weight="600" fill="#F4EBE2">PyTorch</text>
+  </g>
+  
+  <g>
+    <rect x="216" y="268" width="88" height="25" rx="12.5" fill="#141924" stroke="#232938" stroke-width="1" />
+    <text x="260.0" y="283.9" text-anchor="middle" class="f-mono" font-size="9.8" font-weight="600" fill="#F4EBE2">MediaPipe</text>
+  </g>
+  
+  <g>
+    <rect x="312" y="268" width="84" height="25" rx="12.5" fill="#141924" stroke="#232938" stroke-width="1" />
+    <text x="354.0" y="283.9" text-anchor="middle" class="f-mono" font-size="9.8" font-weight="600" fill="#F4EBE2">DeepFace</text>
+  </g>
+  
+  <g>
+    <rect x="404" y="268" width="92" height="25" rx="12.5" fill="#141924" stroke="#4A3D1F" stroke-width="1" />
+    <text x="450.0" y="283.9" text-anchor="middle" class="f-mono" font-size="9.8" font-weight="600" fill="#D4AF37">NLLB-200</text>
+  </g>
+  
+  <g>
+    <rect x="504" y="268" width="108" height="25" rx="12.5" fill="#141924" stroke="#164E3E" stroke-width="1" />
+    <text x="558.0" y="283.9" text-anchor="middle" class="f-mono" font-size="9.8" font-weight="600" fill="#10B981">Ollama Llama 3</text>
+  </g>
+  
+  <g>
+    <rect x="620" y="268" width="66" height="25" rx="12.5" fill="#141924" stroke="#232938" stroke-width="1" />
+    <text x="653.0" y="283.9" text-anchor="middle" class="f-mono" font-size="9.8" font-weight="600" fill="#F4EBE2">Flask</text>
+  </g>
+
+  <!-- Right Animated Multimodal Neural Architecture Visual Card -->
+  <rect x="742" y="84" width="410" height="222" rx="14" fill="#141924" stroke="#232938" stroke-width="1.2" />
+  <text x="762" y="108" class="f-mono" font-size="9.5" font-weight="700" fill="#756E66" letter-spacing="0.12em">LIVE MULTIMODAL FUSION ARCHITECTURE</text>
+
+  <!-- Animated Signal Lines from 3 Input Modalities into Fusion Core -->
+  <path d="M 856 136 C 888 136, 888 172, 918 172" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.4" fill="none" />
+  <path d="M 856 172 H 918" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.4" fill="none" />
+  <path d="M 856 208 C 888 208, 888 172, 918 172" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.4" fill="none" />
+  <circle r="2.8" fill="#D4AF37">
+    <animateMotion dur="2.8s" repeatCount="indefinite" path="M 856 136 C 888 136, 888 172, 918 172" />
+  </circle>
+  <circle r="2.8" fill="#10B981">
+    <animateMotion dur="2.4s" begin="0.7s" repeatCount="indefinite" path="M 856 172 H 918" />
+  </circle>
+  <circle r="2.8" fill="#38BDF8">
+    <animateMotion dur="3.1s" begin="1.3s" repeatCount="indefinite" path="M 856 208 C 888 208, 888 172, 918 172" />
+  </circle>
+
+  <!-- Input Modality Chips -->
+  
+  <g>
+    <rect x="760" y="124" width="96" height="24" rx="12.0" fill="#0C0F16" stroke="#4A3D1F" stroke-width="1" />
+    <text x="808.0" y="139.2" text-anchor="middle" class="f-mono" font-size="9.0" font-weight="600" fill="#D4AF37">Vision + ASL</text>
+  </g>
+  
+  <g>
+    <rect x="760" y="160" width="96" height="24" rx="12.0" fill="#0C0F16" stroke="#164E3E" stroke-width="1" />
+    <text x="808.0" y="175.2" text-anchor="middle" class="f-mono" font-size="9.0" font-weight="600" fill="#10B981">BERT + Voice</text>
+  </g>
+  
+  <g>
+    <rect x="760" y="196" width="96" height="24" rx="12.0" fill="#0C0F16" stroke="#232938" stroke-width="1" />
+    <text x="808.0" y="211.2" text-anchor="middle" class="f-mono" font-size="9.0" font-weight="600" fill="#38BDF8">NLLB 12-Lang</text>
+  </g>
+
+  <!-- Central Empathy Core Box -->
+  <rect x="918" y="146" width="96" height="52" rx="11" fill="#0C0F16" stroke="#D4AF37" stroke-width="1.2" />
+  <text x="966" y="169" text-anchor="middle" class="f-mono" font-size="9.5" font-weight="700" fill="#D4AF37">LLAMA 3</text>
+  <text x="966" y="184" text-anchor="middle" class="f-mono" font-size="8.2" fill="#B3A99E">Empathy Core</text>
+
+  <!-- Dual Radial Telemetry Gauges on Far Right -->
+  
+  <g>
+    <circle cx="1086" cy="148" r="31" fill="#141924" stroke="#1A202E" stroke-width="4" />
+    <circle cx="1086" cy="148" r="31" fill="none" stroke="#10B981" stroke-width="4"
+            stroke-linecap="round" pathLength="100" stroke-dasharray="99.3 0.7"
+            transform="rotate(-90 1086 148)" />
+    <text x="1086" y="149" text-anchor="middle" class="f-mono" font-size="11.5" font-weight="700" fill="#FFFFFF">99.3%</text>
+    <text x="1086" y="161" text-anchor="middle" class="f-mono" font-size="7.5" font-weight="600" fill="#756E66" letter-spacing="0.06em">ASL MLP</text>
+  </g>
+  
+  <g>
+    <circle cx="1086" cy="232" r="31" fill="#141924" stroke="#1A202E" stroke-width="4" />
+    <circle cx="1086" cy="232" r="31" fill="none" stroke="#D4AF37" stroke-width="4"
+            stroke-linecap="round" pathLength="100" stroke-dasharray="92.0 8.0"
+            transform="rotate(-90 1086 232)" />
+    <text x="1086" y="233" text-anchor="middle" class="f-mono" font-size="11.5" font-weight="700" fill="#FFFFFF">2.03ms</text>
+    <text x="1086" y="245" text-anchor="middle" class="f-mono" font-size="7.5" font-weight="600" fill="#756E66" letter-spacing="0.06em">492 FPS</text>
+  </g>
+
+  <!-- Bottom Micro-Metric Footnote inside Architecture Box -->
+  <text x="762" y="256" class="f-mono" font-size="9.2" fill="#B3A99E">● 5-Frame Consensus Gate</text>
+  <text x="762" y="274" class="f-mono" font-size="9.2" fill="#B3A99E">● 54 Dynamic Word Signs</text>
+  <text x="762" y="292" class="f-mono" font-size="9.2" fill="#10B981">● Zero-Cloud Local Privacy</text>
+</svg>

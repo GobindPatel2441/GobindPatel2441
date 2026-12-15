@@ -1,0 +1,48 @@
+name: Sync Profile Telemetry & Contribution Visualizations
+
+on:
+  schedule:
+    - cron: "0 2 * * *" # Runs daily at 02:00 UTC (07:30 IST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    name: Refresh Neural Contribution Matrix & Snake
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Profile Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync 53-Week Neural Contribution Matrix SVGs
+        run: python scripts/update_telemetry.py
+
+      - name: Generate Obsidian & Alabaster Contribution Snake SVGs
+        uses: Platane/snk/svg-only@v3
+        continue-on-error: true
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/contribution/github-snake-dark.svg?palette=github-dark&color_snake=#D4AF37&color_dots=#141923,#12382B,#0E6B4D,#10B981,#D4AF37
+            assets/contribution/github-snake-light.svg?palette=github-light&color_snake=#9B7428&color_dots=#ECE8DE,#B7E4D1,#52B793,#059669,#9B7428
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit & Push Updated Telemetry Assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution/
+          if git diff --staged --quiet; then
+            echo "No telemetry changes detected."
+          else
+            git commit -m "chore(telemetry): auto-sync contribution matrix & activity visualizations"
+            git push
+          fi

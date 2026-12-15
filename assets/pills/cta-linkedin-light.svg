@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 54" width="282" height="54" role="img" aria-label="LinkedIn — in/gobind-patel-807347320">
+  <title>LinkedIn — in/gobind-patel-807347320</title>
+  <desc>Navigate to LinkedIn</desc>
+  <rect x="1" y="1" width="280" height="52" rx="14" fill="#FFFFFF" stroke="#E2DDD0" stroke-width="1.2" />
+  <rect x="10" y="9" width="36" height="36" rx="10" fill="#E6F3FA" stroke="#E2DDD0" stroke-width="1" />
+  <g transform="translate(19, 18)" stroke="#0284C7" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="2" width="14" height="14" rx="2.5" /><line x1="6" y1="8" x2="6" y2="13" /><circle cx="6" cy="5.3" r="0.8" fill="currentColor" /><path d="M9.5 13 V9.8 C9.5 8.5 12.5 8.5 12.5 9.8 V13" />
+  </g>
+  <text x="58" y="25" font-family="'Plus Jakarta Sans', -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#14110D">LinkedIn</text>
+  <text x="58" y="40" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="500" fill="#7E766A">in/gobind-patel-807347320</text>
+  <text x="264" y="31" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#0284C7">↗</text>
+</svg>

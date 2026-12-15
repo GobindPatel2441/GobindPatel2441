@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="About Gobind Patel — Engineering Point of View">
+  <title>About Gobind Patel — Engineering Point of View</title>
+  <desc>Academic record, engineering thesis, and three active engineering focus tracks.</desc>
+  
+  <defs>
+    <linearGradient id="abt-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1710" />
+      <stop offset="52%" stop-color="#0D1718" />
+      <stop offset="100%" stop-color="#12141E" />
+    </linearGradient>
+    <linearGradient id="abt-rim-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#8C6D4F" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="abt-specular" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7E7C4" stop-opacity="0.0" />
+      <stop offset="30%" stop-color="#F7E7C4" stop-opacity="0.55" />
+      <stop offset="70%" stop-color="#10B981" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#F7E7C4" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="abt-gold-text" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7E7C4" />
+      <stop offset="52%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#8C6D4F" />
+    </linearGradient>
+    <linearGradient id="abt-pearl-text" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#B3A99E" />
+    </linearGradient>
+    <linearGradient id="abt-bar-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#F7E7C4" />
+    </linearGradient>
+    <linearGradient id="abt-bar-emerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <radialGradient id="abt-orb-gold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="abt-orb-emerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <filter id="abt-soft-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .f-disp { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; letter-spacing: -0.025em; }
+      .f-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace; }
+      @keyframes cursorBlink {
+        0%, 48% { opacity: 1; }
+        50%, 98% { opacity: 0.12; }
+        100% { opacity: 1; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.30; }
+        50% { opacity: 0.85; }
+      }
+      .cursor-blink { animation: cursorBlink 1.15s infinite; }
+      .node-p1 { animation: nodePulse 4.8s ease-in-out infinite; }
+      .node-p2 { animation: nodePulse 6.2s ease-in-out 1.4s infinite; }
+      .node-p3 { animation: nodePulse 5.4s ease-in-out 2.6s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor-blink, .node-p1, .node-p2, .node-p3 { animation: none !important; }
+        animate, animateMotion, animateTransform { display: none !important; }
+      }
+    </style>
+  </defs>
+  
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="1200" height="430" rx="22" fill="#07090D" />
+  <!-- Cinema Atmospheric Aurora Rim -->
+  <rect x="12" y="12" width="1176" height="406" rx="19"
+        fill="url(#abt-rim)" stroke="url(#abt-rim-border)" stroke-width="1" />
+  <ellipse cx="264" cy="77" rx="336" ry="180" fill="url(#abt-orb-gold)" />
+  <ellipse cx="960" cy="352" rx="312" ry="172" fill="url(#abt-orb-emerald)" />
+  <!-- Inner Primary Glass Card -->
+  <rect x="24" y="24" width="1152" height="382" rx="15"
+        fill="#0C0F16" fill-opacity="0.93" stroke="#26231D" stroke-width="1" />
+  <!-- Top Specular Highlight Line -->
+  <line x1="48" y1="24.5" x2="1152" y2="24.5"
+        stroke="url(#abt-specular)" stroke-width="1.4" />
+
+  <!-- Top Editorial Split: Left = The Point of View | Right = Identity Metadata -->
+  <text x="48" y="60" class="f-mono" font-size="10" font-weight="700" fill="#D4AF37" letter-spacing="0.18em">ENGINEERING THESIS</text>
+  <text x="48" y="92" class="f-sans" font-size="24" font-weight="800" fill="#FFFFFF">Intelligence is only as valuable as its reliability.</text>
+
+  <!-- Vertical Gold Accent Quote Bar -->
+  <rect x="48" y="108" width="3" height="82" rx="1.5" fill="#D4AF37" />
+  <text x="64" y="124" class="f-sans" font-size="13.2" fill="#B3A99E">I design AI systems where machine perception, vector retrieval, and application engineering</text>
+  <text x="64" y="145" class="f-sans" font-size="13.2" fill="#B3A99E">reinforce one another — pairing local-first privacy (Ollama, FAISS, ChromaDB) and ultra-fast</text>
+  <text x="64" y="166" class="f-sans" font-size="13.2" fill="#B3A99E">Groq LPU inference with deterministic safety guardrails, clean APIs, and tactile interfaces</text>
+  <text x="64" y="187" class="f-sans" font-size="13.2" fill="#B3A99E">built for real users across diverse languages and devices.</text>
+
+  <!-- Vertical Divider -->
+  <line x1="726" y1="48" x2="726" y2="206" stroke="#222632" stroke-width="1" />
+
+  <!-- Right Column: Verified Academic & Identity Telemetry -->
+  <text x="754" y="60" class="f-mono" font-size="10" font-weight="700" fill="#10B981" letter-spacing="0.18em">VERIFIED DOSSIER // NOW</text>
+
+  <text x="754" y="88" class="f-mono" font-size="9.5" font-weight="700" fill="#756E66">EDUCATION</text>
+  <text x="862" y="88" class="f-sans" font-size="12.2" font-weight="700" fill="#FFFFFF">B.Tech CSE (AI &amp; ML) · Sri Sri University</text>
+  <text x="862" y="105" class="f-mono" font-size="10.5" fill="#D4AF37">2023–2027 · CGPA 8.89 / 10 (Distinction)</text>
+
+  <text x="754" y="131" class="f-mono" font-size="9.5" font-weight="700" fill="#756E66">ALMA MATER</text>
+  <text x="862" y="131" class="f-sans" font-size="12.2" font-weight="600" fill="#F4EBE2">SAI International School, Bhubaneswar '23</text>
+
+  <text x="754" y="156" class="f-mono" font-size="9.5" font-weight="700" fill="#756E66">INTERNSHIPS</text>
+  <text x="862" y="156" class="f-sans" font-size="12.2" font-weight="600" fill="#F4EBE2">OCAC (Govt. of Odisha) · IBM SkillsBuild</text>
+
+  <text x="754" y="181" class="f-mono" font-size="9.5" font-weight="700" fill="#756E66">BASE</text>
+  <text x="862" y="181" class="f-sans" font-size="12.2" font-weight="600" fill="#F4EBE2">Bhubaneswar, Odisha, India · gobindpatel.netlify.app</text>
+
+  <!-- Horizontal Divider before "In the current cut" -->
+  <line x1="48" y1="220" x2="1152" y2="220" stroke="#222632" stroke-width="1" />
+  <text x="48" y="241" class="f-mono" font-size="10" font-weight="700" fill="#756E66" letter-spacing="0.16em">IN THE CURRENT CUT  —  ACTIVE ENGINEERING PILLARS</text>
+
+  
+  <g>
+    <rect x="48" y="252" width="356" height="136" rx="13" fill="#141924" stroke="#4A3D1F" stroke-width="1" />
+    <line x1="64" y1="252.5" x2="164" y2="252.5" stroke="#D4AF37" stroke-width="2" />
+    <text x="68" y="278" class="f-mono" font-size="9.5" font-weight="700" fill="#D4AF37" letter-spacing="0.08em">TRACK 01 · AFFECTIVE &amp; MULTIMODAL AI</text>
+    <text x="68" y="302" class="f-sans" font-size="15.5" font-weight="700" fill="#FFFFFF">Human-Centered Perception</text>
+    <text x="68" y="330" class="f-sans" font-size="11.4" fill="#B3A99E">Fusing 30 FPS facial vision (DeepFace &amp; MediaPipe),</text><text x="68" y="347" class="f-sans" font-size="11.4" fill="#B3A99E">BERT text sentiment, and 11+ Indic NLLB-200 scripts</text><text x="68" y="364" class="f-sans" font-size="11.4" fill="#B3A99E">with empathetic local Llama 3 inference.</text>
+  </g>
+  <g>
+    <rect x="422" y="252" width="356" height="136" rx="13" fill="#141924" stroke="#164E3E" stroke-width="1" />
+    <line x1="438" y1="252.5" x2="538" y2="252.5" stroke="#10B981" stroke-width="2" />
+    <text x="442" y="278" class="f-mono" font-size="9.5" font-weight="700" fill="#10B981" letter-spacing="0.08em">TRACK 02 · LOW-LATENCY RAG &amp; AGENTS</text>
+    <text x="442" y="302" class="f-sans" font-size="15.5" font-weight="700" fill="#FFFFFF">Grounded Knowledge Retrieval</text>
+    <text x="442" y="330" class="f-sans" font-size="11.4" fill="#B3A99E">Architecting sub-15ms FAISS &amp; ChromaDB vector stores,</text><text x="442" y="347" class="f-sans" font-size="11.4" fill="#B3A99E">anti-hallucination LangChain QA pipelines, and</text><text x="442" y="364" class="f-sans" font-size="11.4" fill="#B3A99E">150+ tok/s Groq LPU streaming interfaces.</text>
+  </g>
+  <g>
+    <rect x="796" y="252" width="356" height="136" rx="13" fill="#141924" stroke="#232938" stroke-width="1" />
+    <line x1="812" y1="252.5" x2="912" y2="252.5" stroke="#38BDF8" stroke-width="2" />
+    <text x="816" y="278" class="f-mono" font-size="9.5" font-weight="700" fill="#38BDF8" letter-spacing="0.08em">TRACK 03 · FULL-STACK &amp; CORE SYSTEMS</text>
+    <text x="816" y="302" class="f-sans" font-size="15.5" font-weight="700" fill="#FFFFFF">End-to-End Software Craft</text>
+    <text x="816" y="330" class="f-sans" font-size="11.4" fill="#B3A99E">Shipping FastAPI, Flask, Node/Express, React 19,</text><text x="816" y="347" class="f-sans" font-size="11.4" fill="#B3A99E">Flutter/Dart, and Core Java OOP systems backed by</text><text x="816" y="364" class="f-sans" font-size="11.4" fill="#B3A99E">MySQL, MongoDB, SQLite, and Docker.</text>
+  </g>
+</svg>
