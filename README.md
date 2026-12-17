@@ -85,9 +85,9 @@ B.Tech student in **Computer Science & Engineering (AI & ML)** at Sri Sri Univer
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution/neural-heatmap.svg?v=202612161145">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/contribution/neural-heatmap-light.svg?v=202612161145">
-    <img src="./assets/contribution/neural-heatmap.svg?v=202612161145" width="100%" alt="GitHub contribution activity matrix">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution/neural-heatmap.svg?v=202612170554">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contribution/neural-heatmap-light.svg?v=202612170554">
+    <img src="./assets/contribution/neural-heatmap.svg?v=202612170554" width="100%" alt="GitHub contribution activity matrix">
   </picture>
 </div>
 
